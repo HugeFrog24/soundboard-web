@@ -6,15 +6,15 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
-    "lint:fix": "next lint --fix && prettier --write \"src/**/*.{js,jsx,ts,tsx,json,css,md}\" && tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix && prettier --write \"src/**/*.{js,jsx,ts,tsx,json,css,md}\" && tsc --noEmit",
     "format": "prettier --write \"src/**/*.{js,jsx,ts,tsx,json,css,md}\"",
     "type-check": "tsc --noEmit",
-    "check": "npm run lint && npm run type-check",
-    "fix": "npm run format && npm run lint:fix"
+    "check": "pnpm run lint && pnpm run type-check",
+    "fix": "pnpm run format && pnpm run lint:fix"
   },
   "dependencies": {
-    "next": "16.2.6",
+    "next": "16.5.1",
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
   },
@@ -27,15 +27,16 @@
     "@typescript-eslint/eslint-plugin": "^8.59.3",
     "@typescript-eslint/parser": "^8.59.3",
     "eslint": "^9.39.4",
-    "eslint-config-next": "16.2.6",
+    "eslint-config-next": "16.5.1",
     "eslint-config-prettier": "^10.1.8",
     "eslint-import-resolver-typescript": "^4.4.4",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-prettier": "^5.5.5",
     "eslint-plugin-simple-import-sort": "^13.0.0",
-    "postcss": "^8.5.14",
+    "postcss": "^8.5.23",
     "prettier": "^3.8.3",
     "tailwindcss": "^4.3.0",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.59.3"
   }
 }
